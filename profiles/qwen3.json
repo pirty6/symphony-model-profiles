@@ -1,0 +1,21 @@
+{
+  "name": "qwen3",
+  "description": "Qwen3 on vLLM: the SDK preamble, real tool calls, the session ends at the result",
+  "matches": "^Qwen/Qwen3",
+  "local": true,
+  "prompt": {
+    "system": "sdk",
+    "notes": {
+      "all": [
+        "Act only through real tool calls: never write a tool call, JSON or a result as text in your answer."
+      ]
+    }
+  },
+  "session": { "endOnSubmit": true, "endAt": "result" },
+  "sampling": { "temperature": 0.6, "top_p": 0.95, "top_k": 20 },
+  "server": [
+    "--no-enable-prefix-caching: the Tenstorrent backend corrupts prompts that resume from cached blocks",
+    "--enable-auto-tool-choice --tool-call-parser hermes: steps act through tool calls",
+    "--reasoning-parser qwen3: its reasoning kept apart from the answer"
+  ]
+}

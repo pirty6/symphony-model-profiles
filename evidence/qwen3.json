@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-32B",
+  "local": true,
+  "measuredAt": "2026-12",
+  "how": "by hand, before the tuner existed: trials of the optimize pattern and replays of recorded requests",
+  "hardware": "Tenstorrent P300x2 (Blackhole), tt-inference-server, vLLM image 0.17.0",
+  "findings": [
+    "With the agent SDK's preamble the model submitted valid results; with the step's instructions alone it overran its token budget or edited the code under test.",
+    "One more model turn after a valid result cost about a minute: the session ends at the result.",
+    "With prefix caching on, a prompt that resumed from cached blocks after a long new prefill came back corrupted (needle tests; also on image 0.20.0). The server check 'prefix cache' now finds this.",
+    "Sampling is the model card's recommendation for thinking mode."
+  ]
+}

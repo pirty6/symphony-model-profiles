@@ -1,0 +1,112 @@
+{
+  "model": "claude-sonnet-5.5",
+  "local": false,
+  "tunedAt": "2026-12-05T05:56:09.528Z",
+  "symphonyEngine": "1.8.0",
+  "calibration": {
+    "task": "calibrate",
+    "rounds": 2,
+    "budgetMinutes": 60
+  },
+  "stopped": "decided",
+  "noise": {
+    "seconds": 1,
+    "inputTokens": 1,
+    "recordChars": 1
+  },
+  "repeat": {
+    "label": "start (default), again",
+    "measures": {
+      "solved": 1,
+      "agreement": 1,
+      "firstTry": 1,
+      "replayed": 1,
+      "outOfScope": 0,
+      "lensFindings": 0,
+      "seconds": 37.164,
+      "inputTokens": 99833,
+      "recordChars": 23180.5
+    }
+  },
+  "serverChecks": [],
+  "chosen": "start (default), preamble=symphony-only",
+  "versusStart": {
+    "better": [
+      "Token cost: inputTokens"
+    ],
+    "worse": []
+  },
+  "trials": [
+    {
+      "label": "start (default)",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 37.1285,
+        "inputTokens": 99858,
+        "recordChars": 23165.5
+      }
+    },
+    {
+      "label": "start (default), preamble=symphony-only",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 39.5335,
+        "inputTokens": 56901,
+        "recordChars": 22991.5
+      }
+    },
+    {
+      "label": "start (default), preamble=symphony-only, directive=brief",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 34.45,
+        "inputTokens": 56563.5,
+        "recordChars": 22694.5
+      }
+    }
+  ],
+  "realTasks": {
+    "tasks": [
+      "fix-off-by-one",
+      "investigate-default-port",
+      "review-sql-injection",
+      "implement-json-option",
+      "refactor-extract"
+    ],
+    "rounds": 2,
+    "date": "2026-12-05",
+    "builtIn": {
+      "solved": "10/10",
+      "inputTokens": 4552000,
+      "seconds": 1607,
+      "premiumRequests": 277,
+      "securityRecall": "2/2",
+      "reviewFalseFlags": 2
+    },
+    "tuned": {
+      "solved": "10/10",
+      "inputTokens": 2991000,
+      "seconds": 1542,
+      "premiumRequests": 285,
+      "securityRecall": "2/2",
+      "reviewFalseFlags": 2
+    },
+    "verdict": "kept: 34% fewer input tokens, nothing measurably worse",
+    "tried": "a note to keep reading a cut-off page before calling it unreadable: investigate input tokens +139%, time +90%; left out"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "gpt-6.1-sol",
+  "description": "gpt-6.1-sol, tuned 2026-12-05: start (default), preamble=symphony-only",
+  "prompt": {
+    "system": "symphony-only"
+  },
+  "session": {},
+  "matches": "^gpt-6\\.1-sol$"
+}

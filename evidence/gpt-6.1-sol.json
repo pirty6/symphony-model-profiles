@@ -1,0 +1,111 @@
+{
+  "model": "gpt-6.1-sol",
+  "local": false,
+  "tunedAt": "2026-12-05T06:03:59.689Z",
+  "symphonyEngine": "1.8.0",
+  "calibration": {
+    "task": "calibrate",
+    "rounds": 2,
+    "budgetMinutes": 60
+  },
+  "stopped": "decided",
+  "noise": {
+    "seconds": 1.18,
+    "inputTokens": 1,
+    "recordChars": 1
+  },
+  "repeat": {
+    "label": "start (default), again",
+    "measures": {
+      "solved": 1,
+      "agreement": 1,
+      "firstTry": 1,
+      "replayed": 1,
+      "outOfScope": 0,
+      "lensFindings": 0,
+      "seconds": 58.00199999999999,
+      "inputTokens": 106650,
+      "recordChars": 24165
+    }
+  },
+  "serverChecks": [],
+  "chosen": "start (default), preamble=symphony-only",
+  "versusStart": {
+    "better": [
+      "Token cost: inputTokens"
+    ],
+    "worse": []
+  },
+  "trials": [
+    {
+      "label": "start (default)",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 49.1125,
+        "inputTokens": 106715.5,
+        "recordChars": 24157
+      }
+    },
+    {
+      "label": "start (default), preamble=symphony-only",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 58.53,
+        "inputTokens": 54520.5,
+        "recordChars": 23598
+      }
+    },
+    {
+      "label": "start (default), preamble=symphony-only, directive=brief",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 68.536,
+        "inputTokens": 68003.5,
+        "recordChars": 23811.5
+      }
+    }
+  ],
+  "realTasks": {
+    "tasks": [
+      "fix-off-by-one",
+      "investigate-default-port",
+      "review-sql-injection",
+      "implement-json-option",
+      "refactor-extract"
+    ],
+    "rounds": 2,
+    "date": "2026-12-08",
+    "builtIn": {
+      "solved": "7/10",
+      "inputTokens": 8590000,
+      "seconds": 3202,
+      "premiumRequests": 465,
+      "securityRecall": "2/2",
+      "reviewFalseFlags": 2
+    },
+    "tuned": {
+      "solved": "10/10",
+      "inputTokens": 4458000,
+      "seconds": 2980,
+      "premiumRequests": 412,
+      "securityRecall": "2/2",
+      "reviewFalseFlags": 2
+    },
+    "verdict": "kept: 3 more tasks solved, 48% fewer input tokens, 11% fewer premium requests"
+  }
+}

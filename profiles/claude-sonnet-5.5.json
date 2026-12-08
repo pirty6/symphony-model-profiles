@@ -1,0 +1,9 @@
+{
+  "name": "claude-sonnet-5.5",
+  "description": "claude-sonnet-5.5, tuned 2026-12-05: start (default), preamble=symphony-only",
+  "prompt": {
+    "system": "symphony-only"
+  },
+  "session": {},
+  "matches": "^claude-sonnet-5\\.5$"
+}

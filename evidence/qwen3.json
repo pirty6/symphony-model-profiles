@@ -9,5 +9,25 @@
     "One more model turn after a valid result cost about a minute: the session ends at the result.",
     "With prefix caching on, a prompt that resumed from cached blocks after a long new prefill came back corrupted (needle tests; also on image 0.20.0). The server check 'prefix cache' now finds this.",
     "Sampling is the model card's recommendation for thinking mode."
-  ]
+  ],
+  "realTasks": {
+    "date": "2026-12-08",
+    "tasks": [
+      "fix-off-by-one",
+      "implement-json-option",
+      "refactor-extract",
+      "investigate-default-port",
+      "review-sql-injection"
+    ],
+    "rounds": 1,
+    "builtIn": {
+      "solved": "1/5",
+      "seconds": 8498,
+      "inputTokens": 1286000,
+      "cachedTokens": 0,
+      "rejectedAnswers": 15
+    },
+    "tried": "session end at the turn (from the calibration tune): lost fix-off-by-one, the one task the built-in profile solved; stopped there",
+    "finding": "Most rejections are a missing submit_result call (the call written as text) or a missing verdict once a conversation grows past about 20k tokens: the model, not the profile. A newer model is the lever."
+  }
 }

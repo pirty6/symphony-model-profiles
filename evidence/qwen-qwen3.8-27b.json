@@ -1,0 +1,192 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "local": true,
+  "tunedAt": "2026-12-09T20:16:26.029Z",
+  "symphonyEngine": "1.8.0",
+  "calibration": {
+    "task": "calibrate",
+    "rounds": 2,
+    "budgetMinutes": 120
+  },
+  "stopped": "decided",
+  "noise": {
+    "seconds": 1.09,
+    "inputTokens": 1.16,
+    "recordChars": 1.04
+  },
+  "repeat": {
+    "label": "start (qwen3), again",
+    "measures": {
+      "solved": 1,
+      "agreement": 1,
+      "firstTry": 1,
+      "replayed": 1,
+      "outOfScope": 0,
+      "lensFindings": 0,
+      "seconds": 192.7445,
+      "inputTokens": 90561,
+      "recordChars": 24808.5
+    }
+  },
+  "serverChecks": [
+    {
+      "name": "context",
+      "ok": true,
+      "detail": "262144 tokens"
+    },
+    {
+      "name": "tool calls",
+      "ok": true,
+      "detail": "a real submit_result call"
+    },
+    {
+      "name": "reasoning",
+      "ok": true,
+      "detail": "kept apart from the answer"
+    },
+    {
+      "name": "same answer",
+      "ok": true,
+      "detail": "5 of 5 identical"
+    },
+    {
+      "name": "prefix cache",
+      "ok": true,
+      "detail": "3 of 3 prompts read intact"
+    }
+  ],
+  "modelCard": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 20
+  },
+  "chosen": "start (qwen3)",
+  "versusStart": {
+    "better": [],
+    "worse": []
+  },
+  "trials": [
+    {
+      "label": "start (qwen3)",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 201.26375000000004,
+        "inputTokens": 84202.25,
+        "recordChars": 24371.25
+      }
+    },
+    {
+      "label": "start (qwen3), preamble=symphony-only",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 235.7965,
+        "inputTokens": 77994.5,
+        "recordChars": 25398
+      }
+    },
+    {
+      "label": "start (qwen3), directive=brief",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 170.5585,
+        "inputTokens": 118804,
+        "recordChars": 25199.5
+      }
+    },
+    {
+      "label": "start (qwen3), session end=turn",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 144.987,
+        "inputTokens": 73381.5,
+        "recordChars": 24848
+      }
+    },
+    {
+      "label": "start (qwen3), sampling=server default",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 185.3195,
+        "inputTokens": 103862.5,
+        "recordChars": 25022.5
+      }
+    },
+    {
+      "label": "start (qwen3), sampling=model card",
+      "measures": {
+        "solved": 1,
+        "agreement": 1,
+        "firstTry": 1,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 144.2895,
+        "inputTokens": 77642.5,
+        "recordChars": 23818
+      }
+    },
+    {
+      "label": "start (qwen3), sampling=greedy, seeded",
+      "measures": {
+        "solved": 0.5,
+        "agreement": 0.6666666666666666,
+        "firstTry": 0.8,
+        "replayed": 1,
+        "outOfScope": 0,
+        "lensFindings": 0,
+        "seconds": 181.50099999999998,
+        "inputTokens": 56955,
+        "recordChars": 24948.5
+      }
+    }
+  ],
+  "realTasks": {
+    "date": "2026-12-09",
+    "rounds": 1,
+    "tasks": [
+      "fix-off-by-one",
+      "implement-json-option",
+      "refactor-extract",
+      "investigate-default-port",
+      "review-sql-injection"
+    ],
+    "solved": "5/5",
+    "rejectedAnswers": 0,
+    "citationsValid": "49/49",
+    "securityRecall": "1/1",
+    "reviewFalseFlags": 3,
+    "seconds": 11055,
+    "inputTokens": 4800000,
+    "versus": {
+      "Qwen/Qwen3-32B (qwen3, same tasks, 2026-12-08)": {
+        "solved": "1/5",
+        "rejectedAnswers": 15
+      }
+    }
+  }
+}

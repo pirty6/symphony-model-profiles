@@ -188,5 +188,28 @@
         "rejectedAnswers": 15
       }
     }
+  },
+  "thinkingOff": {
+    "found": "optimize run (Symphony optimize pattern, 2026-12-10): 3 recorded Symphony calls replayed with fixed seeds, 47.8 s to 22.3 s (-53%); level SYSTEM, the time was reasoning decode (87% of output)",
+    "realTasks": {
+      "date": "2026-12-10",
+      "rounds": 1,
+      "solved": "5/5",
+      "seconds": 3223,
+      "inputTokens": 2839000,
+      "outputTokens": 49300,
+      "rejectedAnswers": 0,
+      "citationsValid": "29/29",
+      "securityRecall": "1/1",
+      "reviewFalseFlags": 1
+    },
+    "versusThinkingOn": {
+      "solved": "5/5",
+      "seconds": 11055,
+      "inputTokens": 4800000,
+      "outputTokens": 348000,
+      "reviewFalseFlags": 3
+    },
+    "tradesAway": "investigate gathered fewer findings (35 vs 59) and split the question into 2 sub-questions instead of 4; answers still right and fully cited"
   }
 }

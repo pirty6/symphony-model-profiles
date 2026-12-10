@@ -1,6 +1,6 @@
 {
   "name": "qwen-qwen3.8-27b",
-  "description": "Qwen3.8-27B on vLLM (Tenstorrent P300x2, tt-inference-server v0.26.1): the SDK preamble, real tool calls, the session ends at the result",
+  "description": "Qwen3.8-27B on vLLM (Tenstorrent P300x2, tt-inference-server v0.26.1): thinking off, the SDK preamble, real tool calls, the session ends at the result",
   "local": true,
   "prompt": {
     "system": "sdk",
@@ -25,5 +25,8 @@
     "--reasoning-parser qwen3: its reasoning kept apart from the answer (the model spec default)",
     "prefix caching is off by the model spec (its hybrid attention layers): every turn re-reads the whole prompt",
     "tt-inference-server v0.26.1 polls 127.0.0.1 for readiness: with --bind-host on another address it kills the server after 90 minutes; bind to all interfaces"
-  ]
+  ],
+  "template": {
+    "enable_thinking": false
+  }
 }
